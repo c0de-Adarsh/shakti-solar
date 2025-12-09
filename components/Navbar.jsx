@@ -18,7 +18,7 @@ const Navbar = () => {
   ];
 
   const cities = [
-    'Mumbai', 'Delhi', 'Bangalore', 'Hyderabad', 'Chennai', 'Kolkata'
+    'Lucknow', 'Kanpur', 'Agra', 'Etawah', 'Barabanki', 'Gorakhpur', 'Varanasi', 'Prayagraj'
   ];
 
   return (
